@@ -1,4 +1,4 @@
-# Theoriteil
+# Theorieteil
 ## Folien
 * Komponenten
 * Bootstrapping
